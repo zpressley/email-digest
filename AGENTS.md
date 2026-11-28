@@ -43,7 +43,7 @@ For multi-step tasks, state a brief plan with verify steps. Strong success crite
 ## Team identity
 - The user's fantasy team is **WAR (Weekend Warriors)**, Yahoo team_id **12**
 - WAR is always the "my team" side in all digest output, scorecard headers, and scoring logic
-- The team was previously called "WIZ" — that name is retired; never use it
+- WIZ is a different, active team: the Whiz Kids, run by Kyle, the commissioner. Zach is the co-commissioner and founder, and his team is WAR. WIZ was never WAR's old name; an earlier AI session confused the two
 - All other teams in the 12-team league are opponents; WAR is never an opponent of itself
 
 ## Key constants

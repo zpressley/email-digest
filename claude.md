@@ -318,7 +318,7 @@ sample-size gating and day-over-day deltas from the statcast snapshots.
 
 **Data source: `combined_players.json` — not Yahoo API.**
 
-Loads all players where `player_type == "Farm"` and `manager == "WIZ"`.
+Loads all players where `player_type == "Farm"` and the manager is `MY_TEAM_ABBR` (WAR), matched through `league_rosters.manager_matches()`.
 Uses `mlb_id` from the file directly — no ID guesswork. Fetches minor
 league stats from MLB Stats API. Evaluates batters against OPS/AVG
 thresholds and pitchers against ERA thresholds. Flags call-up watch
