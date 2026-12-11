@@ -46,6 +46,12 @@ For multi-step tasks, state a brief plan with verify steps. Strong success crite
 - WIZ is a different, active team: the Whiz Kids, run by Kyle, the commissioner. Zach is the co-commissioner and founder, and his team is WAR. WIZ was never WAR's old name; an earlier AI session confused the two
 - All other teams in the 12-team league are opponents; WAR is never an opponent of itself
 
+## Player identity
+- The UPID is the league's ID for a player and the gold standard: one player, one UPID, forever. `data/combined_players.json` carries it as `upid`
+- Match and join players by UPID whenever it is available. Yahoo, MLB and FanGraphs IDs and names are only ways to find the UPID, never a substitute for it
+- Never invent an ID for a player who doesn't match, and never match on name alone when a UPID is at hand. Report the unmatched player instead
+- The full rule lives in the FBPTradeBot repo, `WARP.md`, "Data Identity"
+
 ## Key constants
 - `YAHOO_TEAM_ID = "12"` — hardcoded default in `src/config.py`; the GitHub Actions secret must also be `12`
 - `MY_TEAM_ABBR = "WAR"`
